@@ -1,0 +1,54 @@
+nav{ background-color: dimgray;
+    color: white;
+}
+
+nav ul{display: flex;
+    background-color: orange;
+    padding: 20px;
+    
+}
+
+ul{color:white ;
+    gap: 25px;
+    list-style-type: none;
+    color: white;
+}
+
+.hero{position: relative;
+    background-image: url(pic.jpg);
+    height: 400px; 
+   
+}
+
+.hero h2{color: aliceblue;
+    text-align: center;
+   
+}
+
+.hero p{color: aliceblue;
+    text-align: center;  
+}
+
+footer{background-color: dimgray;
+    text-align: center;
+    color: white;
+    padding: 5px;
+    
+}
+
+a{
+    color: white;
+    
+}
+
+
+body{background-color: lightskyblue;
+font-family: Arial,sans-serif;   
+}
+
+
+
+
+
+
+
